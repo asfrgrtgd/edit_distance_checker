@@ -1,0 +1,602 @@
+{
+  "case-1": {
+    "case_number": 1,
+    "distance": 1,
+    "sample_length": 30,
+    "reference_length": 30
+  },
+  "case-2": {
+    "case_number": 2,
+    "distance": 3,
+    "sample_length": 29,
+    "reference_length": 28
+  },
+  "case-3": {
+    "case_number": 3,
+    "distance": 2,
+    "sample_length": 30,
+    "reference_length": 32
+  },
+  "case-4": {
+    "case_number": 4,
+    "distance": 2,
+    "sample_length": 32,
+    "reference_length": 30
+  },
+  "case-5": {
+    "case_number": 5,
+    "distance": 2,
+    "sample_length": 25,
+    "reference_length": 26
+  },
+  "case-6": {
+    "case_number": 6,
+    "distance": 5,
+    "sample_length": 29,
+    "reference_length": 27
+  },
+  "case-7": {
+    "case_number": 7,
+    "distance": 1,
+    "sample_length": 31,
+    "reference_length": 31
+  },
+  "case-8": {
+    "case_number": 8,
+    "distance": 9,
+    "sample_length": 31,
+    "reference_length": 28
+  },
+  "case-9": {
+    "case_number": 9,
+    "distance": 2,
+    "sample_length": 30,
+    "reference_length": 29
+  },
+  "case-10": {
+    "case_number": 10,
+    "distance": 6,
+    "sample_length": 30,
+    "reference_length": 28
+  },
+  "case-11": {
+    "case_number": 11,
+    "distance": 3,
+    "sample_length": 32,
+    "reference_length": 32
+  },
+  "case-12": {
+    "case_number": 12,
+    "distance": 1,
+    "sample_length": 26,
+    "reference_length": 27
+  },
+  "case-13": {
+    "case_number": 13,
+    "distance": 6,
+    "sample_length": 29,
+    "reference_length": 26
+  },
+  "case-14": {
+    "case_number": 14,
+    "distance": 2,
+    "sample_length": 32,
+    "reference_length": 32
+  },
+  "case-15": {
+    "case_number": 15,
+    "distance": 2,
+    "sample_length": 31,
+    "reference_length": 32
+  },
+  "case-16": {
+    "case_number": 16,
+    "distance": 2,
+    "sample_length": 31,
+    "reference_length": 30
+  },
+  "case-17": {
+    "case_number": 17,
+    "distance": 0,
+    "sample_length": 33,
+    "reference_length": 33
+  },
+  "case-18": {
+    "case_number": 18,
+    "distance": 3,
+    "sample_length": 30,
+    "reference_length": 28
+  },
+  "case-19": {
+    "case_number": 19,
+    "distance": 9,
+    "sample_length": 31,
+    "reference_length": 30
+  },
+  "case-20": {
+    "case_number": 20,
+    "distance": 3,
+    "sample_length": 30,
+    "reference_length": 30
+  },
+  "case-21": {
+    "case_number": 21,
+    "distance": 2,
+    "sample_length": 30,
+    "reference_length": 29
+  },
+  "case-22": {
+    "case_number": 22,
+    "distance": 2,
+    "sample_length": 29,
+    "reference_length": 28
+  },
+  "case-23": {
+    "case_number": 23,
+    "distance": 6,
+    "sample_length": 32,
+    "reference_length": 31
+  },
+  "case-24": {
+    "case_number": 24,
+    "distance": 1,
+    "sample_length": 33,
+    "reference_length": 32
+  },
+  "case-25": {
+    "case_number": 25,
+    "distance": 0,
+    "sample_length": 31,
+    "reference_length": 31
+  },
+  "case-26": {
+    "case_number": 26,
+    "distance": 0,
+    "sample_length": 29,
+    "reference_length": 29
+  },
+  "case-27": {
+    "case_number": 27,
+    "distance": 1,
+    "sample_length": 30,
+    "reference_length": 30
+  },
+  "case-28": {
+    "case_number": 28,
+    "distance": 2,
+    "sample_length": 27,
+    "reference_length": 28
+  },
+  "case-29": {
+    "case_number": 29,
+    "distance": 2,
+    "sample_length": 31,
+    "reference_length": 30
+  },
+  "case-30": {
+    "case_number": 30,
+    "distance": 2,
+    "sample_length": 30,
+    "reference_length": 29
+  },
+  "case-31": {
+    "case_number": 31,
+    "distance": 3,
+    "sample_length": 34,
+    "reference_length": 37
+  },
+  "case-32": {
+    "case_number": 32,
+    "distance": 0,
+    "sample_length": 34,
+    "reference_length": 34
+  },
+  "case-33": {
+    "case_number": 33,
+    "distance": 0,
+    "sample_length": 31,
+    "reference_length": 31
+  },
+  "case-34": {
+    "case_number": 34,
+    "distance": 1,
+    "sample_length": 33,
+    "reference_length": 32
+  },
+  "case-35": {
+    "case_number": 35,
+    "distance": 0,
+    "sample_length": 29,
+    "reference_length": 29
+  },
+  "case-36": {
+    "case_number": 36,
+    "distance": 1,
+    "sample_length": 29,
+    "reference_length": 28
+  },
+  "case-37": {
+    "case_number": 37,
+    "distance": 0,
+    "sample_length": 30,
+    "reference_length": 30
+  },
+  "case-38": {
+    "case_number": 38,
+    "distance": 1,
+    "sample_length": 31,
+    "reference_length": 32
+  },
+  "case-39": {
+    "case_number": 39,
+    "distance": 0,
+    "sample_length": 33,
+    "reference_length": 33
+  },
+  "case-40": {
+    "case_number": 40,
+    "distance": 2,
+    "sample_length": 29,
+    "reference_length": 30
+  },
+  "case-41": {
+    "case_number": 41,
+    "distance": 1,
+    "sample_length": 33,
+    "reference_length": 33
+  },
+  "case-42": {
+    "case_number": 42,
+    "distance": 0,
+    "sample_length": 31,
+    "reference_length": 31
+  },
+  "case-43": {
+    "case_number": 43,
+    "distance": 0,
+    "sample_length": 30,
+    "reference_length": 30
+  },
+  "case-44": {
+    "case_number": 44,
+    "distance": 1,
+    "sample_length": 32,
+    "reference_length": 32
+  },
+  "case-45": {
+    "case_number": 45,
+    "distance": 0,
+    "sample_length": 27,
+    "reference_length": 27
+  },
+  "case-46": {
+    "case_number": 46,
+    "distance": 5,
+    "sample_length": 34,
+    "reference_length": 31
+  },
+  "case-47": {
+    "case_number": 47,
+    "distance": 2,
+    "sample_length": 36,
+    "reference_length": 36
+  },
+  "case-48": {
+    "case_number": 48,
+    "distance": 4,
+    "sample_length": 29,
+    "reference_length": 28
+  },
+  "case-49": {
+    "case_number": 49,
+    "distance": 2,
+    "sample_length": 33,
+    "reference_length": 31
+  },
+  "case-50": {
+    "case_number": 50,
+    "distance": 4,
+    "sample_length": 35,
+    "reference_length": 33
+  },
+  "case-51": {
+    "case_number": 51,
+    "distance": 13,
+    "sample_length": 94,
+    "reference_length": 89
+  },
+  "case-52": {
+    "case_number": 52,
+    "distance": 7,
+    "sample_length": 88,
+    "reference_length": 85
+  },
+  "case-53": {
+    "case_number": 53,
+    "distance": 2,
+    "sample_length": 93,
+    "reference_length": 95
+  },
+  "case-54": {
+    "case_number": 54,
+    "distance": 13,
+    "sample_length": 95,
+    "reference_length": 90
+  },
+  "case-55": {
+    "case_number": 55,
+    "distance": 6,
+    "sample_length": 88,
+    "reference_length": 85
+  },
+  "case-56": {
+    "case_number": 56,
+    "distance": 8,
+    "sample_length": 97,
+    "reference_length": 91
+  },
+  "case-57": {
+    "case_number": 57,
+    "distance": 7,
+    "sample_length": 91,
+    "reference_length": 88
+  },
+  "case-58": {
+    "case_number": 58,
+    "distance": 7,
+    "sample_length": 98,
+    "reference_length": 95
+  },
+  "case-59": {
+    "case_number": 59,
+    "distance": 8,
+    "sample_length": 88,
+    "reference_length": 85
+  },
+  "case-60": {
+    "case_number": 60,
+    "distance": 10,
+    "sample_length": 94,
+    "reference_length": 90
+  },
+  "case-61": {
+    "case_number": 61,
+    "distance": 7,
+    "sample_length": 88,
+    "reference_length": 85
+  },
+  "case-62": {
+    "case_number": 62,
+    "distance": 6,
+    "sample_length": 96,
+    "reference_length": 94
+  },
+  "case-63": {
+    "case_number": 63,
+    "distance": 12,
+    "sample_length": 90,
+    "reference_length": 83
+  },
+  "case-64": {
+    "case_number": 64,
+    "distance": 9,
+    "sample_length": 93,
+    "reference_length": 91
+  },
+  "case-65": {
+    "case_number": 65,
+    "distance": 12,
+    "sample_length": 92,
+    "reference_length": 87
+  },
+  "case-66": {
+    "case_number": 66,
+    "distance": 9,
+    "sample_length": 93,
+    "reference_length": 88
+  },
+  "case-67": {
+    "case_number": 67,
+    "distance": 1,
+    "sample_length": 100,
+    "reference_length": 100
+  },
+  "case-68": {
+    "case_number": 68,
+    "distance": 7,
+    "sample_length": 94,
+    "reference_length": 91
+  },
+  "case-69": {
+    "case_number": 69,
+    "distance": 6,
+    "sample_length": 97,
+    "reference_length": 94
+  },
+  "case-70": {
+    "case_number": 70,
+    "distance": 10,
+    "sample_length": 93,
+    "reference_length": 93
+  },
+  "case-71": {
+    "case_number": 71,
+    "distance": 12,
+    "sample_length": 96,
+    "reference_length": 91
+  },
+  "case-72": {
+    "case_number": 72,
+    "distance": 9,
+    "sample_length": 93,
+    "reference_length": 95
+  },
+  "case-73": {
+    "case_number": 73,
+    "distance": 7,
+    "sample_length": 90,
+    "reference_length": 87
+  },
+  "case-74": {
+    "case_number": 74,
+    "distance": 6,
+    "sample_length": 93,
+    "reference_length": 90
+  },
+  "case-75": {
+    "case_number": 75,
+    "distance": 20,
+    "sample_length": 92,
+    "reference_length": 82
+  },
+  "case-76": {
+    "case_number": 76,
+    "distance": 11,
+    "sample_length": 95,
+    "reference_length": 90
+  },
+  "case-77": {
+    "case_number": 77,
+    "distance": 12,
+    "sample_length": 87,
+    "reference_length": 85
+  },
+  "case-78": {
+    "case_number": 78,
+    "distance": 6,
+    "sample_length": 97,
+    "reference_length": 95
+  },
+  "case-79": {
+    "case_number": 79,
+    "distance": 7,
+    "sample_length": 90,
+    "reference_length": 85
+  },
+  "case-80": {
+    "case_number": 80,
+    "distance": 4,
+    "sample_length": 89,
+    "reference_length": 88
+  },
+  "case-81": {
+    "case_number": 81,
+    "distance": 1,
+    "sample_length": 84,
+    "reference_length": 84
+  },
+  "case-82": {
+    "case_number": 82,
+    "distance": 4,
+    "sample_length": 88,
+    "reference_length": 86
+  },
+  "case-83": {
+    "case_number": 83,
+    "distance": 9,
+    "sample_length": 92,
+    "reference_length": 88
+  },
+  "case-84": {
+    "case_number": 84,
+    "distance": 7,
+    "sample_length": 92,
+    "reference_length": 91
+  },
+  "case-85": {
+    "case_number": 85,
+    "distance": 4,
+    "sample_length": 93,
+    "reference_length": 93
+  },
+  "case-86": {
+    "case_number": 86,
+    "distance": 16,
+    "sample_length": 99,
+    "reference_length": 93
+  },
+  "case-87": {
+    "case_number": 87,
+    "distance": 8,
+    "sample_length": 89,
+    "reference_length": 85
+  },
+  "case-88": {
+    "case_number": 88,
+    "distance": 9,
+    "sample_length": 89,
+    "reference_length": 84
+  },
+  "case-89": {
+    "case_number": 89,
+    "distance": 15,
+    "sample_length": 88,
+    "reference_length": 86
+  },
+  "case-90": {
+    "case_number": 90,
+    "distance": 2,
+    "sample_length": 88,
+    "reference_length": 89
+  },
+  "case-91": {
+    "case_number": 91,
+    "distance": 4,
+    "sample_length": 86,
+    "reference_length": 88
+  },
+  "case-92": {
+    "case_number": 92,
+    "distance": 4,
+    "sample_length": 84,
+    "reference_length": 82
+  },
+  "case-93": {
+    "case_number": 93,
+    "distance": 10,
+    "sample_length": 88,
+    "reference_length": 86
+  },
+  "case-94": {
+    "case_number": 94,
+    "distance": 8,
+    "sample_length": 93,
+    "reference_length": 89
+  },
+  "case-95": {
+    "case_number": 95,
+    "distance": 7,
+    "sample_length": 94,
+    "reference_length": 94
+  },
+  "case-96": {
+    "case_number": 96,
+    "distance": 5,
+    "sample_length": 91,
+    "reference_length": 91
+  },
+  "case-97": {
+    "case_number": 97,
+    "distance": 11,
+    "sample_length": 84,
+    "reference_length": 80
+  },
+  "case-98": {
+    "case_number": 98,
+    "distance": 12,
+    "sample_length": 93,
+    "reference_length": 89
+  },
+  "case-99": {
+    "case_number": 99,
+    "distance": 3,
+    "sample_length": 90,
+    "reference_length": 89
+  },
+  "case-100": {
+    "case_number": 100,
+    "distance": 21,
+    "sample_length": 94,
+    "reference_length": 93
+  }
+}
